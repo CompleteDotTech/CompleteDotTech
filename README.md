@@ -1,3 +1,5 @@
+![Flat icon of an upright document page with a thick royal blue outline, a wide azure header bar, three azure line bars, and a gold bookmark ribbon hanging from the top edge, on a pale background](assets/intro.svg)
+
 # Timothy Wayne Gregg
 
 I run CompleteTech LLC from Cincinnati, OH. Most of my public work lives in the organizations listed below; this personal account is mostly a workshop, and most of its public repositories are forks of other people's projects.
